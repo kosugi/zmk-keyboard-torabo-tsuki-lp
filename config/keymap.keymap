@@ -32,7 +32,7 @@
         };
 
         mo4 {
-            bindings = <&lt 4 LS(LA(LC(INSERT)))>;
+            bindings = <&lt (4) LG(SPACE)>;
             key-positions = <58 59>;
         };
 
